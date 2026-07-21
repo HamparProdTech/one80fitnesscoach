@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 40% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --surface: 210 40% 96%;
+  --border: 214 32% 91%;
+  --muted: 210 40% 94%;
+  --muted-foreground: 215 16% 47%;
+  --primary: 231 74% 33%;
+  --primary-foreground: 0 0% 100%;
+  --primary-soft: 231 74% 96%;
+  --destructive: 0 72% 51%;
+  --ring: 231 74% 33%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.fade-in-up {
+  animation: fade-in-up 0.35s ease-out;
+}
